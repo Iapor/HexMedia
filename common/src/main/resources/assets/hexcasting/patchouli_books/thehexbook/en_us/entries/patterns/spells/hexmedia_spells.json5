@@ -1,0 +1,51 @@
+// 帕秋莉手册条目：图案 → 法术 → HexMedia 法术。
+//
+// 和 HEX CASTING 自己的法术条目（以及模板里的 Dummy Spells）一样，
+// 这个条目直接放在 entries/patterns/spells/ 下，category 为 hexcasting:patterns/spells，
+// 所以它会出现在「法术」分类右侧的章节列表里，而不是在左边单独开一个子分类。
+{
+  name: "hexmedia.book.patterns.spells.hexmedia_spells",
+  category: "hexcasting:patterns/spells",
+  icon: "minecraft:light_gray_concrete",
+  sortnum: 10,
+  advancement: "hexcasting:root",
+  read_by_default: true,
+  pages: [
+    {
+      // 构筑混凝土：vec, num →
+      type: "hexcasting:pattern",
+      op_id: "hexmedia:conjure_concrete",
+      anchor: "hexmedia:conjure_concrete",
+      input: "vec, num",
+      output: "",
+      text: "hexmedia.book.patterns.spells.hexmedia_spells.conjure_concrete",
+    },
+    {
+      // 二分裂：entity →
+      type: "hexcasting:pattern",
+      op_id: "hexmedia:binary_fission",
+      anchor: "hexmedia:binary_fission",
+      input: "entity",
+      output: "",
+      text: "hexmedia.book.patterns.spells.hexmedia_spells.binary_fission",
+    },
+    {
+      // 发散思维：entity →
+      type: "hexcasting:pattern",
+      op_id: "hexmedia:allay_to_vex",
+      anchor: "hexmedia:allay_to_vex",
+      input: "entity",
+      output: "",
+      text: "hexmedia.book.patterns.spells.hexmedia_spells.allay_to_vex",
+    },
+    {
+      // 整理思绪：entity →
+      type: "hexcasting:pattern",
+      op_id: "hexmedia:vex_to_allay",
+      anchor: "hexmedia:vex_to_allay",
+      input: "entity",
+      output: "",
+      text: "hexmedia.book.patterns.spells.hexmedia_spells.vex_to_allay",
+    },
+  ],
+}

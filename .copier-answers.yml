@@ -1,0 +1,21 @@
+# Changes here will be overwritten by Copier; NEVER EDIT MANUALLY
+# https://copier.readthedocs.io/en/stable/updating/#never-change-the-answers-file-manually
+_commit: v2.2.4
+_src_path: gh:FallingColors/hexdummy
+advanced: true
+capitalize_platforms: false
+classname: Hexmedia
+default_branch: main
+description: HexMedia addon for Hex Casting
+display_name: HexMedia
+github_repo: hexmedia
+github_user: Iapor
+homepage_url: https://iapor.github.io/hexmedia
+java_package: io.github.iapor.hexmedia
+kotlin_package: io.github.iapor.hexmedia
+mappings_name: Mojmap
+minecraft_version_in_mod_version: true
+mit_license: true
+mod_version: 0.1.0
+modid: hexmedia
+sources_url: https://github.com/Iapor/hexmedia

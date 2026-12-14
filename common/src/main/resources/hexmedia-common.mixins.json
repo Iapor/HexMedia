@@ -1,0 +1,22 @@
+{
+  "required": true,
+  "package": "io.github.iapor.hexmedia.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "minVersion": "0.8",
+  "client": [
+  ],
+  "mixins": [
+    "MixinClipContext",
+    "MixinDatagenMain",
+    "MixinItemEntity",
+    "MixinLivingEntityHurt",
+    "MixinOpEntityRaycast",
+    "MixinPlayerBasedCastEnv",
+    "MixinServerPlayerDie"
+  ],
+  "plugin": "io.github.iapor.hexmedia.mixin.HexmediaMixinConfigPlugin",
+  "refmap": "hexmedia-common.refmap.json",
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

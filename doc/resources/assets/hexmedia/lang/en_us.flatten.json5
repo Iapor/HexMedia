@@ -1,0 +1,8 @@
+{
+  hexdoc: {
+    hexmedia: {
+      title: "HexMedia Book",
+      description: "HexMedia addon for Hex Casting",
+    },
+  }
+}

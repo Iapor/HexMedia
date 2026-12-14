@@ -1,0 +1,34 @@
+// 帕秋莉手册条目：图案 → 法术 → 媒质塑形。
+{
+  name: "hexmedia.book.patterns.spells.media_shaping",
+  category: "hexcasting:patterns/spells",
+  icon: "hexcasting:amethyst_dust",
+  sortnum: 11,
+  advancement: "hexcasting:root",
+  read_by_default: true,
+  pages: [
+    {
+      // 构筑媒质晶体：vec, num1, num2 →
+      type: "hexcasting:pattern",
+      op_id: "hexmedia:conjure_media_crystal",
+      anchor: "hexmedia:conjure_media_crystal",
+      input: "vec, num1, num2",
+      output: "",
+      text: "hexmedia.book.patterns.spells.media_shaping.desc",
+    },
+    {
+      // num1 的对应关系单独放到下一页，免得图案页的正文太挤。
+      type: "patchouli:text",
+      text: "hexmedia.book.patterns.spells.media_shaping.desc.2",
+    },
+    {
+      // 构筑媒质屏障：vec →
+      type: "hexcasting:pattern",
+      op_id: "hexmedia:conjure_media_barrier",
+      anchor: "hexmedia:barrier",
+      input: "vector",
+      output: "",
+      text: "hexmedia.book.patterns.spells.media_shaping.barrier",
+    },
+  ],
+}

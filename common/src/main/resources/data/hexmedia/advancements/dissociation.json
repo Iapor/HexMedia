@@ -1,0 +1,23 @@
+{
+  "parent": "hexcasting:enlightenment",
+  "display": {
+    "icon": {
+      "item": "hexmedia:media_barrier"
+    },
+    "title": {
+      "translate": "advancements.hexmedia.dissociation.title"
+    },
+    "description": {
+      "translate": "advancements.hexmedia.dissociation.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "impossible": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

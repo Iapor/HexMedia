@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "hexmedia:block/media_barrier"
+    }
+  }
+}

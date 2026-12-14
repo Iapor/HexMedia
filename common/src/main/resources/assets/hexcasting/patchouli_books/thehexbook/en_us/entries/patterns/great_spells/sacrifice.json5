@@ -1,0 +1,26 @@
+// 帕秋莉手册条目：图案 → 卓越法术 → 牺牲。
+// 卓越法术放在 HEX CASTING 自带的 great_spells 分类里，和它的其他大法术并列。
+{
+  name: "hexmedia.book.patterns.great_spells.sacrifice",
+  category: "hexcasting:patterns/great_spells",
+  icon: "minecraft:amethyst_cluster",
+  sortnum: 10,
+  advancement: "hexcasting:root",
+  read_by_default: true,
+  pages: [
+    {
+      // 牺牲：没有参数，也没有输出
+      type: "hexcasting:pattern",
+      op_id: "hexmedia:sacrifice",
+      anchor: "hexmedia:sacrifice",
+      input: "",
+      output: "",
+      text: "hexmedia.book.patterns.great_spells.sacrifice.desc",
+    },
+    {
+      // 接续的正文：文字太长会把手册字体挤小，所以单独放到下一页。
+      type: "patchouli:text",
+      text: "hexmedia.book.patterns.great_spells.sacrifice.desc.2",
+    },
+  ],
+}

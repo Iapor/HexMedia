@@ -1,0 +1,151 @@
+{
+  hexmedia: {
+    // Command messages
+    command: {
+      placedissociationstructure: {
+        warning: "This will replace and place a 27*27*27 structure centered on the coordinates you gave. Please leave enough space and avoid important builds.",
+      },
+    },
+    // HexMedia's own mishap texts.
+    // MishapBadEntity uses hexcasting.mishap.bad_entity ("needs %s but got %s");
+    // this text fills in the first %s.
+    mishap: {
+      no_baby_form: "a creature with a juvenile form",
+      not_baby: "an adult creature",
+      allay: "an allay",
+      vex: "a vex",
+      crucio_victim: "a creature being tortured to the brink of death by Crucio and not yet brainswept",
+    },
+    book: {
+      patterns: {
+        spells: {
+          hexmedia_spells: {
+            "": "HexMedia Spells",
+            conjure_concrete: "Conjure concrete of the given color at the given position. Costs 10 media (1/1000 Amethyst Dust).$(br2)Color mapping:$(br)0: White, 1: Light Gray, 2: Gray, 3: Black,$(br)4: Brown, 5: Red, 6: Orange, 7: Yellow,$(br)8: Lime, 9: Green, 10: Cyan, 11: Light Blue,$(br)12: Blue, 13: Purple, 14: Magenta, 15: Pink.",
+            binary_fission: "Cruelly tear the given creature apart with media, splitting it evenly into two juveniles. Costs 10 Amethyst Dust.",
+            allay_to_vex: "Corrupt an allay's media with a tangle of thoughts, forcing it to split in pain and produce two vexes that hunt you down. Costs 50 Amethyst Dust.",
+            vex_to_allay: "Soothe a frantic vex, calming it back into its blue form. Costs 50 Amethyst Dust.",
+          },
+          media_shaping: {
+            "": "Media Shaping",
+            desc: {
+              "": "Conjure num2 (up to 640) crystals of the type given by num1 at vec, at a media cost equal to the media contained in those items.",
+              "2": "num1: 0 - Amethyst Dust, 1 - Amethyst Shard, 2 - Charged Amethyst.",
+            },
+            barrier: "Conjure a Media Barrier at the given position. It is sturdy enough to survive explosions, and only creatures whose minds have been torn can pass through it. Costs 1 Amethyst Dust.",
+          },
+        },
+        great_spells: {
+          sacrifice: {
+            "": "Sacrifice",
+            desc: {
+              "": "I offer myself to $(l)Nature/$.$(k)Gah—sss/$$(br)Let $(k)Wngah/$ the media ebb before $(k)Sss—/$ the name; let the name fade after $(k)Gahwng/$ the form.",
+              "2": "The thicker the media, the higher the $(k)Gahssswng/$ flame; the higher the flame, the less need to ask $(k)Wng—gah/$ whence the fire came.$(br)After the burst, the $(k)Sssgah/$ ashes need not remember that they were ever ashes; $(k)Wngsss—/$ after the explosion, the wind need not remember $(k)Gahwng/$ what it once blew over.$(br)The more media, the more intricate the $(k)Sss/$ substitutions; $(k)Gah—wng/$ the deeper the materials summoned.$(k)....sssgah/$",
+            },
+          },
+          crucio: {
+            "": "Crucio",
+            desc: {
+              "": "Torment the target with media steeped in malice. Costs five times the target's current health in Amethyst Dust; against others like me, the price is higher.",
+              "2": "$(o)$(#A8A8A8)He felt every bone in his body burning, his head splitting apart, his eyeballs rolling madly inside his skull. He wished it would stop soon... wished he would pass out... die.../$/$",
+            },
+            pain_extraction: {
+              "": "Extract the pain of a creature tortured to the brink of death, straight from above its heart, and infuse it into the given block, causing it to change in a peculiar way.",
+              "2": "$(o)$(#8B0000)Stripped of all thought and feeling, these hollow shells will never suffer again./$/$",
+            },
+            // Dissociation: the structure, its use, and the Crown of Thorns (the last three pages require the hexmedia:dissociation advancement).
+            dissociation: {
+              "": "After practicing Crucio and Pain Extraction on others again and again, I noticed something: the part of the extracted media that belongs to pain will not stay put.$(br)It is not strong enough, and there is no vessel fit to hold it; it soon dissipates and is nearly impossible to use.$(br)I tried many times, and what was left was always something thin and pale, no different from ordinary media.",
+              "2": "Then I understood: pain needs a sturdier shell, and a core that can remember it.$(br)$(l:hexcasting:patterns/spells/media_shaping#hexmedia:barrier)Media Barriers/$ are sturdy enough, and Akashic Records can store information — if the most intense pain were sealed in such a structure, perhaps it would not disperse.$(br)And the most intense pain exists only in that instant when a person is on the brink of death but has not yet died.",
+              "3": "I designed this structure.$(br)Following the shape of a third-order Menger sponge, 8000 blocks of media barrier form the shell; its cavities make the pain echo back and forth inside, so it does not scatter.$(br)Place an Akashic Record at the exact center, then extend Akashic Ligatures outward in six directions.$(br)The Record is the anchor; the Ligatures are the veins that guide the pain.",
+              center: "The outer shell is a third-order Menger sponge; at its exact center is the structure shown, built around an Akashic Record.",
+              center_name: "Akashic Core",
+              after: {
+                "": "I tortured myself to my last breath, stood beside the Record, and cast Pain Extraction upon it.$(br)The moment the pain left my body, I felt no relief.$(br)Only emptiness.$(br)As if something had been torn out of my chest entirely, leaving not even an echo.$(br)It took me a long time to remember that I should breathe.",
+                "2": "But the power remained. It settled in the Crown, quiet and warm, like a heart still beating that is not mine.$(br)Since then, whenever I cast, I can feel it stirring gently among the thorns.$(br)Yet every time I finish, I remember that emptiness and the confusion that followed: how could pain so intense simply be gone?",
+              },
+              wreath: "This is that Crown. It is now called the Crown of Thorns.$(br)It remembers those pains for me, and bears them for me. When I wear it, I can feel the pain that was drawn out flowing among the thorns, waiting for my call.$(br)Whether or not any of this was worth it, this power is mine now.",
+            },
+          },
+        },
+      },
+    },
+  },
+
+  hexcasting: {
+    action: {
+      "hexmedia:": {
+        conjure_concrete: "Conjure Concrete",
+        binary_fission: "Binary Fission",
+        allay_to_vex: "Scatter Thoughts",
+        vex_to_allay: "Collect Thoughts",
+        sacrifice: "Sacrifice",
+        crucio: "Crucio",
+        pain_extraction: "Pain Extraction",
+        conjure_media_crystal: "Conjure Media Crystal",
+        conjure_media_barrier: "Conjure Media Barrier",
+      },
+    },
+  },
+
+  effect: {
+    hexmedia: {
+      crucio_cursed: "Crucio",
+    },
+  },
+
+  block: {
+    hexmedia: {
+      media_barrier: "Media Barrier",
+    },
+  },
+
+  item: {
+    hexmedia: {
+      wreath_of_torment: {
+        "": "Crown of Thorns",
+        media: "Contains: %s/%s Amethyst Dust (%s)",
+        desc: {
+          "1": "Only those who have completely stripped away pain can bear it",
+          "2": "Deepens the wearer's understanding of pain",
+          "3": "Crucio extends the wearer's reach and guides the wearer back from the other side",
+          "4": "Damage the wearer takes and deals is converted into twice as much media, stored within the Crown",
+          "5": "-50% damage taken, plus an additional -10% per negative effect, up to -90%",
+          "6": "Each non-negative effect grants the wearer a 5% media consumption reduction, up to 50%",
+        },
+      },
+    },
+  },
+
+  death: {
+    attack: {
+      crucio: "%s crumbled away under Crucio",
+    },
+  },
+
+  advancements: {
+    hexmedia: {
+      dissociation: {
+        title: "Dissociation",
+        description: "Pain was once proof of existence. But what did it really feel like? You cannot remember, and you will never feel it again.",
+      },
+    },
+  },
+
+  text: {
+    "autoconfig.hexmedia": {
+      title: "HexMedia Config",
+      category: {
+        server: "Server",
+      },
+      option: {
+        server: {
+          crucioSound: {
+            "": "Crucio Sound",
+            "@Tooltip": "Whether the target of Crucio keeps making its own hurt sounds.",
+          },
+        },
+      },
+    },
+  },
+}

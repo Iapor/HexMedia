@@ -1,0 +1,7 @@
+accessWidener   v2  named
+
+# 钻心剜骨需要播放生物自己的受伤音效
+accessible method net/minecraft/world/entity/LivingEntity getHurtSound (Lnet/minecraft/world/damagesource/DamageSource;)Lnet/minecraft/sounds/SoundEvent;
+
+# 苦痛冠冕需要改写 actuallyHurt 的伤害
+accessible method net/minecraft/world/entity/LivingEntity actuallyHurt (Lnet/minecraft/world/damagesource/DamageSource;F)V
