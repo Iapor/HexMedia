@@ -185,6 +185,7 @@ cython_debug/
 .vscode/
 dsh-tmp/
 logs/
+logs_*/
 crash-reports/
 错误报告-*/
 *.hprof
