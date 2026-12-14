@@ -34,6 +34,9 @@
             },
             barrier: "Conjure a Media Barrier at the given position. It is sturdy enough to survive explosions, and only creatures whose minds have been torn can pass through it. Costs 1 Amethyst Dust.",
           },
+          media_barrier: {
+            "": "Media Barrier",
+          },
         },
         great_spells: {
           sacrifice: {
@@ -56,7 +59,7 @@
             // Dissociation: the structure, its use, and the Crown of Thorns (the last three pages require the hexmedia:dissociation advancement).
             dissociation: {
               "": "After practicing Crucio and Pain Extraction on others again and again, I noticed something: the part of the extracted media that belongs to pain will not stay put.$(br)It is not strong enough, and there is no vessel fit to hold it; it soon dissipates and is nearly impossible to use.$(br)I tried many times, and what was left was always something thin and pale, no different from ordinary media.",
-              "2": "Then I understood: pain needs a sturdier shell, and a core that can remember it.$(br)$(l:hexcasting:patterns/spells/media_shaping#hexmedia:barrier)Media Barriers/$ are sturdy enough, and Akashic Records can store information — if the most intense pain were sealed in such a structure, perhaps it would not disperse.$(br)And the most intense pain exists only in that instant when a person is on the brink of death but has not yet died.",
+              "2": "Then I understood: pain needs a sturdier shell, and a core that can remember it.$(br)$(l:hexcasting:patterns/spells/media_barrier)Media Barriers/$ are sturdy enough, and Akashic Records can store information — if the most intense pain were sealed in such a structure, perhaps it would not disperse.$(br)And the most intense pain exists only in that instant when a person is on the brink of death but has not yet died.",
               "3": "I designed this structure.$(br)Following the shape of a third-order Menger sponge, 8000 blocks of media barrier form the shell; its cavities make the pain echo back and forth inside, so it does not scatter.$(br)Place an Akashic Record at the exact center, then extend Akashic Ligatures outward in six directions.$(br)The Record is the anchor; the Ligatures are the veins that guide the pain.",
               center: "The outer shell is a third-order Menger sponge; at its exact center is the structure shown, built around an Akashic Record.",
               center_name: "Akashic Core",

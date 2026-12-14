@@ -1,0 +1,20 @@
+// 帕秋莉手册条目：图案 → 法术 → 媒质屏障。
+{
+  name: "hexmedia.book.patterns.spells.media_barrier",
+  category: "hexcasting:patterns/spells",
+  icon: "hexmedia:media_barrier",
+  sortnum: 12,
+  advancement: "hexcasting:root",
+  read_by_default: true,
+  pages: [
+    {
+      // 构筑媒质屏障：vec →
+      type: "hexcasting:pattern",
+      op_id: "hexmedia:conjure_media_barrier",
+      anchor: "hexmedia:conjure_media_barrier",
+      input: "vector",
+      output: "",
+      text: "hexmedia.book.patterns.spells.media_shaping.barrier",
+    },
+  ],
+}

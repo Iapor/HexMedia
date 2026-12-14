@@ -21,14 +21,5 @@
       type: "patchouli:text",
       text: "hexmedia.book.patterns.spells.media_shaping.desc.2",
     },
-    {
-      // 构筑媒质屏障：vec →
-      type: "hexcasting:pattern",
-      op_id: "hexmedia:conjure_media_barrier",
-      anchor: "hexmedia:barrier",
-      input: "vector",
-      output: "",
-      text: "hexmedia.book.patterns.spells.media_shaping.barrier",
-    },
   ],
 }
