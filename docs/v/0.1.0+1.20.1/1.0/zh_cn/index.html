@@ -1,0 +1,915 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+      <title>HexMedia Book</title>
+      <meta charset="utf-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1" />
+      <meta name="description" content="HexMedia addon for Hex Casting" />
+      <meta name="author" content="Iapor" />
+        <link rel="None" type="image/ico" href="favicon.ico" />
+        <link rel="icon" type="image/png" href="favicon-16x16.png" />
+        <link rel="icon" type="image/png" href="favicon-32x32.png" />
+        <link rel="icon" type="image/png" href="favicon-64x64.png" />
+        <link rel="icon" type="image/png" href="favicon-96x96.png" />
+        <link rel="icon" type="image/png" href="favicon-180x180.png" />
+        <link rel="apple-touch-icon" type="image/png" href="apple-touch-icon-57x57.png" />
+        <link rel="apple-touch-icon" type="image/png" href="apple-touch-icon-60x60.png" />
+        <link rel="apple-touch-icon" type="image/png" href="apple-touch-icon-72x72.png" />
+        <link rel="apple-touch-icon" type="image/png" href="apple-touch-icon-76x76.png" />
+        <link rel="apple-touch-icon" type="image/png" href="apple-touch-icon-114x114.png" />
+        <link rel="apple-touch-icon" type="image/png" href="apple-touch-icon-120x120.png" />
+        <link rel="apple-touch-icon" type="image/png" href="apple-touch-icon-144x144.png" />
+        <link rel="apple-touch-icon" type="image/png" href="apple-touch-icon-152x152.png" />
+        <link rel="apple-touch-icon" type="image/png" href="apple-touch-icon-167x167.png" />
+        <link rel="apple-touch-icon" type="image/png" href="apple-touch-icon-180x180.png" />
+        <link rel="None" type="image/png" href="mstile-70x70.png" />
+        <link rel="None" type="image/png" href="mstile-270x270.png" />
+        <link rel="None" type="image/png" href="mstile-310x310.png" />
+        <link rel="None" type="image/png" href="mstile-310x150.png" />
+        <link rel="shortcut icon" type="image/png" href="favicon-196x196.png" />
+      <link rel="mask-icon" href="https://raw.githubusercontent.com/hexdoc-dev/hexdoc/main/media/safari-pinned-tab.svg" color="#332233">
+<meta property="og:type" content="website" />
+<meta property="og:title" content="HexMedia Book" />
+<meta property="og:image" content="https://iapor.github.io/HexMedia/v/0.1.0+1.20.1/1.0/zh_cn/icon.png" />
+<meta property="og:url" content="https://iapor.github.io/HexMedia/v/0.1.0+1.20.1/1.0/zh_cn" />
+<meta property="og:description" content="HexMedia addon for Hex Casting" />
+<meta property="og:site_name" content="HexMedia (0.1.0+1.20.1)" />
+      <script src="https://code.jquery.com/jquery-1.12.4.min.js"
+      integrity="sha384-nvAa0+6Qg9clwYCGGPpDQLVpLNn0fRaROjHqs13t4Ggj3Ez50XnGQqc/r8MhnRDZ" crossorigin="anonymous"></script>
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@3.4.1/dist/css/bootstrap.min.css"
+        integrity="sha384-HSMxcRTRxnN+Bdg0JdbxYKrThecOKuH5zCYotlSAcp1+c8xmyTe9GYg1l9a69psu" crossorigin="anonymous">
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.3.0/font/bootstrap-icons.css">
+      <script src="https://cdn.jsdelivr.net/npm/bootstrap@3.4.1/dist/js/bootstrap.min.js"
+        integrity="sha384-aJ21OjlMXNL5UyIl/XNwTMqvzeRMZH2w8c5cRVpzpU8Y5bApTppSuUkhZXN0VxHd" crossorigin="anonymous"></script>
+      <link rel="stylesheet" href="index.css">
+      <link rel="stylesheet" href="textures.css">
+      <noscript>
+        <style>
+          /* for accessibility */
+          .spoilered {
+            filter: none !important;
+          }
+        </style>
+      </noscript>
+        <script type="module" src="index.js"></script>
+  <script type="module" src="hexcasting.js"></script>
+  <script type="module" src="hexcasting_render.js"></script>
+  </head>
+  <body>
+<nav class="navbar navbar-default navbar-static-top">
+  <div class="container">
+    <div class="navbar-header">
+      <button
+        type="button"
+        class="navbar-toggle collapsed"
+        data-toggle="collapse"
+        data-target="#navbar-collapse"
+        aria-expanded="false"
+      >
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+        <span class="icon-bar"></span>
+      </button>
+      <a class="navbar-brand" href="../../../..">HexMedia Book</a>
+    </div>
+    <div class="collapse navbar-collapse" id="navbar-collapse">
+      <ul class="nav navbar-nav navbar-right">
+            <li>
+    <a
+      href="https://github.com/Iapor/HexMedia/tree/c51695d05519ac78df6bf8a57a781297816e5fb1"
+        target="_blank"
+      class="navbar-link"
+      role="button"
+      aria-haspopup="true"
+      aria-expanded="false"
+    >GitHub <i class="bi bi-box-arrow-up-right external-link-icon"></i></a>
+  </li>
+        <li class="dropdown">
+          <a
+            href=""
+            class="dropdown-toggle"
+            data-toggle="dropdown"
+            role="button"
+            aria-haspopup="true"
+            aria-expanded="false"
+          >0.1.0+1.20.1 <span class="caret"></span></a>
+          <ul class="dropdown-menu" id="version-dropdown"></ul>
+        </li>
+        <li class="dropdown">
+          <a
+            href=""
+            class="dropdown-toggle"
+            data-toggle="dropdown"
+            role="button"
+            aria-haspopup="true"
+            aria-expanded="false"
+          >简体中文 (中国大陆) <span class="caret"></span></a>
+          <ul class="dropdown-menu dropdown-menu-left" id="lang-dropdown"></ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<div class="container" style="margin-top: 3em;">
+  <blockquote>
+      <h1><p>这是HexMedia文档的在线版本。</p></h1>
+      <p><strong>条目的模糊处理相当于剧透警告</strong>。点击条目即可取消模糊，不过这么做有可能破坏游戏后期的进程与体验。也可点击<a href="?nospoiler">此处</a>以取消所有模糊。</p>
+      <span id="old-version-notice" class="hidden">
+        <br />
+        <p><i>往事犹若异乡；他们在那里做的事情都不一样。</i></p>
+      </span>
+  </blockquote>
+</div>
+<div class="container">
+<div id="table-of-contents"></div>
+<nav class="toc-container">
+  <h2 class="page-header">
+    <span class="nobr">目录<a
+      href="javascript:void(0)"
+      class="permalink toggle-link small"
+      data-target="toc-category"
+      title="显示或收起全部"
+    ><i class="bi bi-list-nested"></i></a><a
+    href="#table-of-contents"
+    class="permalink small toc-permalink"
+    title="Permalink"
+  ><i class="bi bi-link-45deg"></i></a></span>
+  </h2>
+    <details class="toc-category">
+      <summary><a href="#patterns/spells" class="toc-elem "><img
+      title="附魔书"
+      alt="附魔书"
+      src="https://raw.githubusercontent.com/PrismarineJS/minecraft-assets/a14c64362abe4a12c2dfd87f8d1673af9d1b09f4/data/1.20.2/items/enchanted_book.png"
+      loading="lazy"
+      class="item-texture  texture pixelated"
+    > 法术</a></summary>
+      <ul>
+          <li><a href="#patterns/spells/hexmedia_spells" class="toc-elem "><img
+      title="淡灰色混凝土"
+      alt="淡灰色混凝土"
+      src="https://hexdoc-dev.github.io/hexdoc-minecraft/v/1.20.1/1.0.dev1/assets/minecraft/textures/block/light_gray_concrete.png"
+      loading="lazy"
+      class="item-texture  texture "
+    > HexMedia 法术</a></li>
+          <li><a href="#patterns/spells/media_shaping" class="toc-elem "><img
+      title="紫水晶粉"
+      alt="紫水晶粉"
+      src="https://raw.githubusercontent.com/FallingColors/HexMod/eefaf2d411b6360519c9f56fbfe6b0dfba047425/Common/src/main/resources/assets/hexcasting/textures/item/amethyst_dust.png"
+      loading="lazy"
+      class="item-texture  texture pixelated"
+    > 媒质塑形</a></li>
+          <li><a href="#patterns/spells/media_barrier" class="toc-elem "><img
+      title="媒质屏障"
+      alt="媒质屏障"
+      src="https://iapor.github.io/HexMedia/v/0.1.0+1.20.1/1.0/assets/hexmedia/textures/block/media_barrier.png"
+      loading="lazy"
+      class="item-texture  texture "
+    > 媒质屏障</a></li>
+      </ul>
+    </details>
+    <details class="toc-category">
+      <summary><a href="#patterns/great_spells" class="toc-elem "><img
+      title="潮涌能量"
+      alt="潮涌能量"
+      src="https://raw.githubusercontent.com/PrismarineJS/minecraft-assets/a14c64362abe4a12c2dfd87f8d1673af9d1b09f4/data/1.20.2/mob_effect/conduit_power.png"
+      loading="lazy"
+      class="item-texture  texture pixelated"
+    > 卓越法术</a></summary>
+      <ul>
+          <li><a href="#patterns/great_spells/sacrifice" class="toc-elem "><img
+      title="紫水晶簇"
+      alt="紫水晶簇"
+      src="https://raw.githubusercontent.com/PrismarineJS/minecraft-assets/a14c64362abe4a12c2dfd87f8d1673af9d1b09f4/data/1.20.2/blocks/amethyst_cluster.png"
+      loading="lazy"
+      class="item-texture  texture pixelated"
+    > 牺牲</a></li>
+          <li><a href="#patterns/great_spells/crucio" class="toc-elem "><img
+      title="发酵蛛眼"
+      alt="发酵蛛眼"
+      src="https://raw.githubusercontent.com/PrismarineJS/minecraft-assets/a14c64362abe4a12c2dfd87f8d1673af9d1b09f4/data/1.20.2/items/fermented_spider_eye.png"
+      loading="lazy"
+      class="item-texture  texture pixelated"
+    > 钻心剜骨</a></li>
+      </ul>
+    </details>
+</nav>
+  <main class="book-body">
+<section id="patterns/spells">
+    <h2 class="category-title page-header">
+    <img
+      title="附魔书"
+      alt="附魔书"
+      src="https://raw.githubusercontent.com/PrismarineJS/minecraft-assets/a14c64362abe4a12c2dfd87f8d1673af9d1b09f4/data/1.20.2/items/enchanted_book.png"
+      loading="lazy"
+      class="item-texture  texture pixelated"
+    >法术<a
+    href="#table-of-contents"
+    class="permalink small"
+    title="Jump to top"
+  ><i class="bi bi-box-arrow-up"></i></a><a
+    href="#patterns/spells"
+    class="permalink small"
+    title="Permalink"
+  ><i class="bi bi-link-45deg"></i></a></h2>
+    <p>能以魔法影响到世界的图案和操作。</p>
+<div id="patterns/spells/hexmedia_spells" class="entry">
+    <h3 class="entry-title page-header">
+    <img
+      title="淡灰色混凝土"
+      alt="淡灰色混凝土"
+      src="https://hexdoc-dev.github.io/hexdoc-minecraft/v/1.20.1/1.0.dev1/assets/minecraft/textures/block/light_gray_concrete.png"
+      loading="lazy"
+      class="item-texture  texture "
+    >HexMedia 法术<a
+    href="#table-of-contents"
+    class="permalink small"
+    title="Jump to top"
+  ><i class="bi bi-box-arrow-up"></i></a><a
+    href="#patterns/spells/hexmedia_spells"
+    class="permalink small"
+    title="Permalink"
+  ><i class="bi bi-link-45deg"></i></a></h3>
+  <div id="patterns/spells/hexmedia_spells@hexmedia:conjure_concrete" class="">
+<h4 class="pattern-title">构筑混凝土 (vec, num →)<a
+    href="#patterns/spells/hexmedia_spells@hexmedia:conjure_concrete"
+    class="permalink small"
+    title="Permalink"
+  ><i class="bi bi-link-45deg"></i></a></h4>
+  <details class="details-collapsible">
+    <summary class="collapse-details collapse-spell"></summary>
+    <div class="dropdown spell-settings-dropdown">
+      <span
+        href=""
+        class="dropdown-toggle spell-settings-toggle"
+        data-toggle="dropdown"
+        role="button"
+        aria-haspopup="true"
+        aria-expanded="false"
+      >
+        <i class="bi bi-gear-fill"></i>
+      </span>
+      <ul class="dropdown-menu">
+        <li class="dropdown-submenu">
+          <a
+            href=""
+            class="dropdown-toggle"
+            data-toggle="dropdown"
+            role="button"
+            aria-haspopup="true"
+            aria-expanded="false"
+          >渲染方式</a>
+          <ul class="dropdown-menu dropdown-menu-left render-dropdowns"></ul>
+        </li>
+        <li class="dropdown-submenu">
+          <a
+            href=""
+            class="dropdown-toggle"
+            data-toggle="dropdown"
+            role="button"
+            aria-haspopup="true"
+            aria-expanded="false"
+          >配色</a>
+          <ul class="dropdown-menu dropdown-menu-left palette-dropdowns"></ul>
+        </li>
+      </ul>
+    </div>
+      <canvas
+        class="spell-viz"
+        width="216"
+        height="216"
+        data-string="wwqwwaqwedwaqwwqqwedwaqwwqqwedwaqww"
+        data-start="east"
+        data-per-world="False"
+      >浏览器不支持图案的可视化。图案代码见此：wwqwwaqwedwaqwwqqwedwaqwwqqwedwaqww</canvas>
+  </details>
+      <p>在所给坐标处构建给定颜色的混凝土。消耗 10 点媒质（1/1000 紫水晶粉）。</p><p>颜色对应关系：<br />0：白色，1：淡灰色，2：灰色，3：黑色，<br />4：棕色，5：红色，6：橙色，7：黄色，<br />8：黄绿色，9：绿色，10：青色，11：淡蓝色，<br />12：蓝色，13：紫色，14：品红色，15：粉红色。</p>
+  </div>
+<br />
+  <div id="patterns/spells/hexmedia_spells@hexmedia:binary_fission" class="">
+<h4 class="pattern-title">二分裂 (entity →)<a
+    href="#patterns/spells/hexmedia_spells@hexmedia:binary_fission"
+    class="permalink small"
+    title="Permalink"
+  ><i class="bi bi-link-45deg"></i></a></h4>
+  <details class="details-collapsible">
+    <summary class="collapse-details collapse-spell"></summary>
+    <div class="dropdown spell-settings-dropdown">
+      <span
+        href=""
+        class="dropdown-toggle spell-settings-toggle"
+        data-toggle="dropdown"
+        role="button"
+        aria-haspopup="true"
+        aria-expanded="false"
+      >
+        <i class="bi bi-gear-fill"></i>
+      </span>
+      <ul class="dropdown-menu">
+        <li class="dropdown-submenu">
+          <a
+            href=""
+            class="dropdown-toggle"
+            data-toggle="dropdown"
+            role="button"
+            aria-haspopup="true"
+            aria-expanded="false"
+          >渲染方式</a>
+          <ul class="dropdown-menu dropdown-menu-left render-dropdowns"></ul>
+        </li>
+        <li class="dropdown-submenu">
+          <a
+            href=""
+            class="dropdown-toggle"
+            data-toggle="dropdown"
+            role="button"
+            aria-haspopup="true"
+            aria-expanded="false"
+          >配色</a>
+          <ul class="dropdown-menu dropdown-menu-left palette-dropdowns"></ul>
+        </li>
+      </ul>
+    </div>
+      <canvas
+        class="spell-viz"
+        width="216"
+        height="216"
+        data-string="qwwaqawqewqaqweqwaqawwq"
+        data-start="south_west"
+        data-per-world="False"
+      >浏览器不支持图案的可视化。图案代码见此：qwwaqawqewqaqweqwaqawwq</canvas>
+  </details>
+      <p>用媒质残忍地撕裂所给生物，将其均匀分为两份幼年体，消耗10紫水晶粉。</p>
+  </div>
+<br />
+  <div id="patterns/spells/hexmedia_spells@hexmedia:allay_to_vex" class="">
+<h4 class="pattern-title">发散思维 (entity →)<a
+    href="#patterns/spells/hexmedia_spells@hexmedia:allay_to_vex"
+    class="permalink small"
+    title="Permalink"
+  ><i class="bi bi-link-45deg"></i></a></h4>
+  <details class="details-collapsible">
+    <summary class="collapse-details collapse-spell"></summary>
+    <div class="dropdown spell-settings-dropdown">
+      <span
+        href=""
+        class="dropdown-toggle spell-settings-toggle"
+        data-toggle="dropdown"
+        role="button"
+        aria-haspopup="true"
+        aria-expanded="false"
+      >
+        <i class="bi bi-gear-fill"></i>
+      </span>
+      <ul class="dropdown-menu">
+        <li class="dropdown-submenu">
+          <a
+            href=""
+            class="dropdown-toggle"
+            data-toggle="dropdown"
+            role="button"
+            aria-haspopup="true"
+            aria-expanded="false"
+          >渲染方式</a>
+          <ul class="dropdown-menu dropdown-menu-left render-dropdowns"></ul>
+        </li>
+        <li class="dropdown-submenu">
+          <a
+            href=""
+            class="dropdown-toggle"
+            data-toggle="dropdown"
+            role="button"
+            aria-haspopup="true"
+            aria-expanded="false"
+          >配色</a>
+          <ul class="dropdown-menu dropdown-menu-left palette-dropdowns"></ul>
+        </li>
+      </ul>
+    </div>
+      <canvas
+        class="spell-viz"
+        width="216"
+        height="216"
+        data-string="waqawdeqewdwe"
+        data-start="south_east"
+        data-per-world="False"
+      >浏览器不支持图案的可视化。图案代码见此：waqawdeqewdwe</canvas>
+  </details>
+      <p>用杂乱的思绪污染悦灵的媒质，使它痛苦地分裂，产生两个恼鬼来追杀你。消耗50紫水晶粉</p>
+  </div>
+<br />
+  <div id="patterns/spells/hexmedia_spells@hexmedia:vex_to_allay" class="">
+<h4 class="pattern-title">整理思绪 (entity →)<a
+    href="#patterns/spells/hexmedia_spells@hexmedia:vex_to_allay"
+    class="permalink small"
+    title="Permalink"
+  ><i class="bi bi-link-45deg"></i></a></h4>
+  <details class="details-collapsible">
+    <summary class="collapse-details collapse-spell"></summary>
+    <div class="dropdown spell-settings-dropdown">
+      <span
+        href=""
+        class="dropdown-toggle spell-settings-toggle"
+        data-toggle="dropdown"
+        role="button"
+        aria-haspopup="true"
+        aria-expanded="false"
+      >
+        <i class="bi bi-gear-fill"></i>
+      </span>
+      <ul class="dropdown-menu">
+        <li class="dropdown-submenu">
+          <a
+            href=""
+            class="dropdown-toggle"
+            data-toggle="dropdown"
+            role="button"
+            aria-haspopup="true"
+            aria-expanded="false"
+          >渲染方式</a>
+          <ul class="dropdown-menu dropdown-menu-left render-dropdowns"></ul>
+        </li>
+        <li class="dropdown-submenu">
+          <a
+            href=""
+            class="dropdown-toggle"
+            data-toggle="dropdown"
+            role="button"
+            aria-haspopup="true"
+            aria-expanded="false"
+          >配色</a>
+          <ul class="dropdown-menu dropdown-menu-left palette-dropdowns"></ul>
+        </li>
+      </ul>
+    </div>
+      <canvas
+        class="spell-viz"
+        width="216"
+        height="216"
+        data-string="waqawdeqedade"
+        data-start="south_east"
+        data-per-world="False"
+      >浏览器不支持图案的可视化。图案代码见此：waqawdeqedade</canvas>
+  </details>
+      <p>安抚狂乱的恼鬼，让它平静下来恢复到蓝色形态。消耗50紫水晶粉</p>
+  </div>
+<br />
+</div>
+<div id="patterns/spells/media_shaping" class="entry">
+    <h3 class="entry-title page-header">
+    <img
+      title="紫水晶粉"
+      alt="紫水晶粉"
+      src="https://raw.githubusercontent.com/FallingColors/HexMod/eefaf2d411b6360519c9f56fbfe6b0dfba047425/Common/src/main/resources/assets/hexcasting/textures/item/amethyst_dust.png"
+      loading="lazy"
+      class="item-texture  texture pixelated"
+    >媒质塑形<a
+    href="#table-of-contents"
+    class="permalink small"
+    title="Jump to top"
+  ><i class="bi bi-box-arrow-up"></i></a><a
+    href="#patterns/spells/media_shaping"
+    class="permalink small"
+    title="Permalink"
+  ><i class="bi bi-link-45deg"></i></a></h3>
+  <div id="patterns/spells/media_shaping@hexmedia:conjure_media_crystal" class="">
+<h4 class="pattern-title">构筑媒质晶体 (vec, num1, num2 →)<a
+    href="#patterns/spells/media_shaping@hexmedia:conjure_media_crystal"
+    class="permalink small"
+    title="Permalink"
+  ><i class="bi bi-link-45deg"></i></a></h4>
+  <details class="details-collapsible">
+    <summary class="collapse-details collapse-spell"></summary>
+    <div class="dropdown spell-settings-dropdown">
+      <span
+        href=""
+        class="dropdown-toggle spell-settings-toggle"
+        data-toggle="dropdown"
+        role="button"
+        aria-haspopup="true"
+        aria-expanded="false"
+      >
+        <i class="bi bi-gear-fill"></i>
+      </span>
+      <ul class="dropdown-menu">
+        <li class="dropdown-submenu">
+          <a
+            href=""
+            class="dropdown-toggle"
+            data-toggle="dropdown"
+            role="button"
+            aria-haspopup="true"
+            aria-expanded="false"
+          >渲染方式</a>
+          <ul class="dropdown-menu dropdown-menu-left render-dropdowns"></ul>
+        </li>
+        <li class="dropdown-submenu">
+          <a
+            href=""
+            class="dropdown-toggle"
+            data-toggle="dropdown"
+            role="button"
+            aria-haspopup="true"
+            aria-expanded="false"
+          >配色</a>
+          <ul class="dropdown-menu dropdown-menu-left palette-dropdowns"></ul>
+        </li>
+      </ul>
+    </div>
+      <canvas
+        class="spell-viz"
+        width="216"
+        height="216"
+        data-string="eeewdwaqwadawq"
+        data-start="south_west"
+        data-per-world="False"
+      >浏览器不支持图案的可视化。图案代码见此：eeewdwaqwadawq</canvas>
+  </details>
+      <p>在vec处构建num1对应的媒质晶体，num2个（最大640），消耗等同于这些物品所含的媒质量</p>
+  </div>
+<br />
+    <p>num1 对应：0-紫水晶粉，1-紫水晶碎片，2-充能紫水晶。</p>
+<br />
+</div>
+<div id="patterns/spells/media_barrier" class="entry">
+    <h3 class="entry-title page-header">
+    <img
+      title="媒质屏障"
+      alt="媒质屏障"
+      src="https://iapor.github.io/HexMedia/v/0.1.0+1.20.1/1.0/assets/hexmedia/textures/block/media_barrier.png"
+      loading="lazy"
+      class="item-texture  texture "
+    >媒质屏障<a
+    href="#table-of-contents"
+    class="permalink small"
+    title="Jump to top"
+  ><i class="bi bi-box-arrow-up"></i></a><a
+    href="#patterns/spells/media_barrier"
+    class="permalink small"
+    title="Permalink"
+  ><i class="bi bi-link-45deg"></i></a></h3>
+  <div id="patterns/spells/media_barrier@hexmedia:conjure_media_barrier" class="">
+<h4 class="pattern-title">构筑媒质屏障 (vector →)<a
+    href="#patterns/spells/media_barrier@hexmedia:conjure_media_barrier"
+    class="permalink small"
+    title="Permalink"
+  ><i class="bi bi-link-45deg"></i></a></h4>
+  <details class="details-collapsible">
+    <summary class="collapse-details collapse-spell"></summary>
+    <div class="dropdown spell-settings-dropdown">
+      <span
+        href=""
+        class="dropdown-toggle spell-settings-toggle"
+        data-toggle="dropdown"
+        role="button"
+        aria-haspopup="true"
+        aria-expanded="false"
+      >
+        <i class="bi bi-gear-fill"></i>
+      </span>
+      <ul class="dropdown-menu">
+        <li class="dropdown-submenu">
+          <a
+            href=""
+            class="dropdown-toggle"
+            data-toggle="dropdown"
+            role="button"
+            aria-haspopup="true"
+            aria-expanded="false"
+          >渲染方式</a>
+          <ul class="dropdown-menu dropdown-menu-left render-dropdowns"></ul>
+        </li>
+        <li class="dropdown-submenu">
+          <a
+            href=""
+            class="dropdown-toggle"
+            data-toggle="dropdown"
+            role="button"
+            aria-haspopup="true"
+            aria-expanded="false"
+          >配色</a>
+          <ul class="dropdown-menu dropdown-menu-left palette-dropdowns"></ul>
+        </li>
+      </ul>
+    </div>
+      <canvas
+        class="spell-viz"
+        width="216"
+        height="216"
+        data-string="wewewewewewdwewedwwwdwwdwwwdewwwqadaqwqw"
+        data-start="south_west"
+        data-per-world="False"
+      >浏览器不支持图案的可视化。图案代码见此：wewewewewewdwewedwwwdwwdwwwdewwwqadaqwqw</canvas>
+  </details>
+      <p>在所给坐标处构建媒质屏障，这种屏障足够坚硬，可以在爆炸中幸存，且只能让被意识撕裂的生物通过。消耗1紫水晶粉。</p>
+  </div>
+<br />
+</div>
+</section>
+<section id="patterns/great_spells">
+    <h2 class="category-title page-header">
+    <img
+      title="潮涌能量"
+      alt="潮涌能量"
+      src="https://raw.githubusercontent.com/PrismarineJS/minecraft-assets/a14c64362abe4a12c2dfd87f8d1673af9d1b09f4/data/1.20.2/mob_effect/conduit_power.png"
+      loading="lazy"
+      class="item-texture  texture pixelated"
+    >卓越法术<a
+    href="#table-of-contents"
+    class="permalink small"
+    title="Jump to top"
+  ><i class="bi bi-box-arrow-up"></i></a><a
+    href="#patterns/great_spells"
+    class="permalink small"
+    title="Permalink"
+  ><i class="bi bi-link-45deg"></i></a></h2>
+    <p>这类法术据信极难施放，但也极为强力。记载它们的文献极为<a href="https://hexcasting.hexxy.media/v/0.11.3/1.0/en_us#items/scroll">少见</a>（据称理由充分）。这也许只是某些消亡的老古董口中的胡言乱语，不过——它们只是简单的图案罢了。</p><p>试试看又能出什么错呢？</p>
+<div id="patterns/great_spells/sacrifice" class="entry">
+    <h3 class="entry-title page-header">
+    <img
+      title="紫水晶簇"
+      alt="紫水晶簇"
+      src="https://raw.githubusercontent.com/PrismarineJS/minecraft-assets/a14c64362abe4a12c2dfd87f8d1673af9d1b09f4/data/1.20.2/blocks/amethyst_cluster.png"
+      loading="lazy"
+      class="item-texture  texture pixelated"
+    >牺牲<a
+    href="#table-of-contents"
+    class="permalink small"
+    title="Jump to top"
+  ><i class="bi bi-box-arrow-up"></i></a><a
+    href="#patterns/great_spells/sacrifice"
+    class="permalink small"
+    title="Permalink"
+  ><i class="bi bi-link-45deg"></i></a></h3>
+  <div id="patterns/great_spells/sacrifice@hexmedia:sacrifice" class="">
+<h4 class="pattern-title">牺牲<a
+    href="#patterns/great_spells/sacrifice@hexmedia:sacrifice"
+    class="permalink small"
+    title="Permalink"
+  ><i class="bi bi-link-45deg"></i></a></h4>
+  <details class="details-collapsible">
+    <summary class="collapse-details collapse-spell"></summary>
+    <div class="dropdown spell-settings-dropdown">
+      <span
+        href=""
+        class="dropdown-toggle spell-settings-toggle"
+        data-toggle="dropdown"
+        role="button"
+        aria-haspopup="true"
+        aria-expanded="false"
+      >
+        <i class="bi bi-gear-fill"></i>
+      </span>
+      <ul class="dropdown-menu">
+        <li class="dropdown-submenu">
+          <a
+            href=""
+            class="dropdown-toggle"
+            data-toggle="dropdown"
+            role="button"
+            aria-haspopup="true"
+            aria-expanded="false"
+          >渲染方式</a>
+          <ul class="dropdown-menu dropdown-menu-left render-dropdowns"></ul>
+        </li>
+        <li class="dropdown-submenu">
+          <a
+            href=""
+            class="dropdown-toggle"
+            data-toggle="dropdown"
+            role="button"
+            aria-haspopup="true"
+            aria-expanded="false"
+          >配色</a>
+          <ul class="dropdown-menu dropdown-menu-left palette-dropdowns"></ul>
+        </li>
+      </ul>
+    </div>
+      <canvas
+        class="spell-viz"
+        width="216"
+        height="216"
+        data-string="wewdwewawwdewqqwdaddadwqqwedww"
+        data-start="north_west"
+        data-per-world="True"
+      >浏览器不支持图案的可视化。图案代码见此：wewdwewawwdewqqwdaddadwqqwedww</canvas>
+  </details>
+      <p>把我献给<strong>自然</strong>。<span class="obfuscated">嗄——嘶</span><br />让<span class="obfuscated">嗡嘎</span>媒质先于<span class="obfuscated">嘶——</span>名字退潮，让名字后于<span class="obfuscated">嘎嗡</span>形体熄灭。</p>
+  </div>
+<br />
+    <p>媒质愈厚，<span class="obfuscated">嘎嘶嗡</span>火光愈高；火光愈高，<span class="obfuscated">嗡——嗄</span>愈不必问火从何来。<br />爆裂之后，<span class="obfuscated">嘶嘎</span>灰烬不必记得自己曾是灰烬；<span class="obfuscated">嗡嘶——</span>爆炸之后，风也不必记得自己吹过<span class="obfuscated">嗄嗡</span>何物。<br />媒质愈多，<span class="obfuscated">嘶</span>置换愈繁，<span class="obfuscated">嘎——嗡</span>所召之材愈深。<span class="obfuscated">……嘶嗄</span></p>
+<br />
+</div>
+<div id="patterns/great_spells/crucio" class="entry">
+    <h3 class="entry-title page-header">
+    <img
+      title="发酵蛛眼"
+      alt="发酵蛛眼"
+      src="https://raw.githubusercontent.com/PrismarineJS/minecraft-assets/a14c64362abe4a12c2dfd87f8d1673af9d1b09f4/data/1.20.2/items/fermented_spider_eye.png"
+      loading="lazy"
+      class="item-texture  texture pixelated"
+    >钻心剜骨<a
+    href="#table-of-contents"
+    class="permalink small"
+    title="Jump to top"
+  ><i class="bi bi-box-arrow-up"></i></a><a
+    href="#patterns/great_spells/crucio"
+    class="permalink small"
+    title="Permalink"
+  ><i class="bi bi-link-45deg"></i></a></h3>
+  <div id="patterns/great_spells/crucio@hexmedia:crucio" class="">
+<h4 class="pattern-title">钻心剜骨 (entity →)<a
+    href="#patterns/great_spells/crucio@hexmedia:crucio"
+    class="permalink small"
+    title="Permalink"
+  ><i class="bi bi-link-45deg"></i></a></h4>
+  <details class="details-collapsible">
+    <summary class="collapse-details collapse-spell"></summary>
+    <div class="dropdown spell-settings-dropdown">
+      <span
+        href=""
+        class="dropdown-toggle spell-settings-toggle"
+        data-toggle="dropdown"
+        role="button"
+        aria-haspopup="true"
+        aria-expanded="false"
+      >
+        <i class="bi bi-gear-fill"></i>
+      </span>
+      <ul class="dropdown-menu">
+        <li class="dropdown-submenu">
+          <a
+            href=""
+            class="dropdown-toggle"
+            data-toggle="dropdown"
+            role="button"
+            aria-haspopup="true"
+            aria-expanded="false"
+          >渲染方式</a>
+          <ul class="dropdown-menu dropdown-menu-left render-dropdowns"></ul>
+        </li>
+        <li class="dropdown-submenu">
+          <a
+            href=""
+            class="dropdown-toggle"
+            data-toggle="dropdown"
+            role="button"
+            aria-haspopup="true"
+            aria-expanded="false"
+          >配色</a>
+          <ul class="dropdown-menu dropdown-menu-left palette-dropdowns"></ul>
+        </li>
+      </ul>
+    </div>
+      <canvas
+        class="spell-viz"
+        width="216"
+        height="216"
+        data-string="wwwqweqwawwwqweqweaadadadadaeadqeadadaadaqdqeadqdadaddqeadqdadaqadadaeadqeada"
+        data-start="north_east"
+        data-per-world="True"
+      >浏览器不支持图案的可视化。图案代码见此：wwwqweqwawwwqweqweaadadadadaeadqeadadaadaqdqeadqdadaddqeadqdadaqadadaeadqeada</canvas>
+  </details>
+      <p>以包含恶意的媒质折磨目标，消耗目标当前生命值五倍的紫水晶粉，对其他像我这样的存在则需要付出更多</p>
+  </div>
+<br />
+    <p><i><span style="color: #A8A8A8">他感觉全身的骨头都在燃烧，脑袋四分五裂，眼球在脑壳里疯狂地转动。他希望赶快停止……希望自己昏过去……死掉……</span></i></p>
+<br />
+  <div id="patterns/great_spells/crucio@hexmedia:pain_extraction" class="">
+<h4 class="pattern-title">苦痛剥离 (entity, vector →)<a
+    href="#patterns/great_spells/crucio@hexmedia:pain_extraction"
+    class="permalink small"
+    title="Permalink"
+  ><i class="bi bi-link-45deg"></i></a></h4>
+  <details class="details-collapsible">
+    <summary class="collapse-details collapse-spell"></summary>
+    <div class="dropdown spell-settings-dropdown">
+      <span
+        href=""
+        class="dropdown-toggle spell-settings-toggle"
+        data-toggle="dropdown"
+        role="button"
+        aria-haspopup="true"
+        aria-expanded="false"
+      >
+        <i class="bi bi-gear-fill"></i>
+      </span>
+      <ul class="dropdown-menu">
+        <li class="dropdown-submenu">
+          <a
+            href=""
+            class="dropdown-toggle"
+            data-toggle="dropdown"
+            role="button"
+            aria-haspopup="true"
+            aria-expanded="false"
+          >渲染方式</a>
+          <ul class="dropdown-menu dropdown-menu-left render-dropdowns"></ul>
+        </li>
+        <li class="dropdown-submenu">
+          <a
+            href=""
+            class="dropdown-toggle"
+            data-toggle="dropdown"
+            role="button"
+            aria-haspopup="true"
+            aria-expanded="false"
+          >配色</a>
+          <ul class="dropdown-menu dropdown-menu-left palette-dropdowns"></ul>
+        </li>
+      </ul>
+    </div>
+      <canvas
+        class="spell-viz"
+        width="216"
+        height="216"
+        data-string="eeeeedqewaadadadadaaw"
+        data-start="south_west"
+        data-per-world="False"
+      >浏览器不支持图案的可视化。图案代码见此：eeeeedqewaadadadadaaw</canvas>
+  </details>
+      <p>从心脏正上方抽离被折磨到濒死的生物的痛苦，注入到所给方块之中，让其发生独特的变化</p>
+  </div>
+<br />
+    <p><i><span style="color: #8B0000">失去了所有思维和情感，这些空壳再也不会受苦了</span></i></p>
+<br />
+    <p>在别人身上反复练习钻心剜骨和苦痛剥离之后，我注意到一件事：被抽出的媒质里，属于痛苦的那一部分留不住。<br />它的强度不够，又没有合适的容器可以盛放，很快就会逸散，难以利用。<br />我试过很多次，最后剩下的总是些寡淡的、和普通媒质没什么两样的残余。</p>
+<br />
+    <p>后来我想明白了：痛苦需要更坚固的外壳，也需要一个能记住它的核心。<a href="#patterns/spells/media_barrier">媒质屏障</a>足够坚固，阿卡夏记录能储存信息——如果把最浓烈的痛苦封进这样的结构，它或许就不会散去。<br />而最浓烈的痛苦，只存在于一个人濒死、却还没有死去的那一瞬间。</p>
+<br />
+    <p>我设计了这样的结构。<br />按照三阶门格海绵的形状，用 8000 块媒质屏障构建外壳；它的孔洞会让痛苦在其中反复回荡，不会四处逸散。<br />在正中心放下一块阿卡夏记录，再用阿卡夏桥接块向六个方向伸出。<br />记录是锚，桥接块是导引痛苦的脉络。</p>
+<br />
+  <h5 class="multiblock-name">
+    阿卡夏核心
+  </h5>
+  <details class="details-collapsible multiblock-details">
+    <summary class="collapse-details">
+    <span class="collapse-recipe-show">点击以显示多方块</span>
+    <span class="collapse-recipe-hide">点击以隐藏多方块</span>
+  </summary>
+        <div class="multiblock-ingredient">
+          <div class="item-slot">
+            <img
+              alt="Spotlight inventory slot"
+              src="https://raw.githubusercontent.com/hexdoc-dev/hexdoc/e37c5d449995dd1f84b43079b91dfcca78a6fdde/src/hexdoc/_export/resources/assets/hexdoc/textures/gui/spotlight.png"
+            >
+            <img
+      title="阿卡夏桥接块"
+      alt="阿卡夏桥接块"
+      src="https://hexcasting.hexxy.media/v/0.11.3/1.0/assets/hexcasting/textures/block/akashic_ligature.png"
+      loading="lazy"
+      class="item-texture  texture "
+    >
+          </div>
+          <span class="multiblock-ingredient-amount">20x 阿卡夏桥接块</span>
+        </div>
+        <div class="multiblock-ingredient">
+          <div class="item-slot">
+            <img
+              alt="Spotlight inventory slot"
+              src="https://raw.githubusercontent.com/hexdoc-dev/hexdoc/e37c5d449995dd1f84b43079b91dfcca78a6fdde/src/hexdoc/_export/resources/assets/hexdoc/textures/gui/spotlight.png"
+            >
+            <img
+      title="阿卡夏记录"
+      alt="阿卡夏记录"
+      src="https://hexcasting.hexxy.media/v/0.11.3/1.0/assets/hexcasting/textures/block/akashic_record.png"
+      loading="lazy"
+      class="item-texture  texture "
+    >
+          </div>
+          <span class="multiblock-ingredient-amount">1x 阿卡夏记录</span>
+        </div>
+  </details>
+      <p>结构外围是三阶门格海绵，它的正中心是如图所示的以阿卡夏记录为核心的结构。</p>
+<br />
+    <p>我把自己折磨到只剩一口气，站到记录旁边，把苦痛剥离施放在它身上。<br />痛苦离开身体的那一刻，我没有感到解脱。<br />只有空。<br />像是有什么东西被从胸口整个抽走了，连回响都没有留下。<br />我花了很久，才想起自己应该呼吸。</p>
+<br />
+    <p>但力量留下来了。它沉在冠冕里，安静、温热，像一颗还在跳动的、不属于我的心脏。<br />从那以后，每次施法，我都能感觉到它在荆棘之间轻轻牵动。<br />只是每次用完，我都会想起那一瞬间的空洞，和随后的困惑：那么强烈的痛苦，怎么会说没有就没有了？</p>
+<br />
+  <h4 class="spotlight-title page-header">荆棘之冠</h4>
+  <div class="spotlight">
+    <img
+      alt="Spotlight inventory slot"
+      src="https://raw.githubusercontent.com/hexdoc-dev/hexdoc/e37c5d449995dd1f84b43079b91dfcca78a6fdde/src/hexdoc/_export/resources/assets/hexdoc/textures/gui/spotlight.png"
+    >
+    <img
+      title="荆棘之冠"
+      alt="荆棘之冠"
+      src="https://raw.githubusercontent.com/Iapor/HexMedia/c51695d05519ac78df6bf8a57a781297816e5fb1/common/src/main/resources/assets/hexmedia/textures/item/wreath_of_torment.png"
+      loading="lazy"
+      class="item-texture  texture pixelated"
+    >
+  </div>
+      <p>这就是那顶冠冕。现在它叫荆棘之冠。<br />它替我记住了那些痛苦，也替我承担了它们。戴上它，我能感觉到那些被取出的痛苦在荆棘之间流动，等待我的召唤。<br />无论这一切值不值得，现在这份力量为我所用了。</p>
+<br />
+</div>
+</section>
+  </main>
+</div>
+      <footer class="footer">
+        <div class="container text-muted">
+          <p>该页面不是Minecraft的官方产品，不隶属于Mojang和Microsoft，且不代表Mojang和Microsoft的意见。</p><p>Minecraft的游戏内容和资源均为各自所有者的知识财产。</p><p>使用<a href="https://pypi.org/project/hexdoc/" target="_blank">hexdoc</a>精心制作。❤️</p>
+        </div>
+      </footer>
+  </body>
+</html>
